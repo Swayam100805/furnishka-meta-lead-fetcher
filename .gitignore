@@ -1,9 +1,10 @@
-# Environment
 .env
-
-# Python
+.venv/
+venv/
 __pycache__/
-*.pyc
-
-# Data files
+*.py[cod]
 data/*.db
+new_leads.json
+new_leads.csv
+rejected_leads.csv
+submission/
